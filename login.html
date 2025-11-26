@@ -38,6 +38,12 @@
 document.querySelector("input[value='Log in']").addEventListener("click", () => {
   const email = document.getElementById("email").value;
   const password = document.getElementById("loinpassword").value;
+  let userEmail=localStorage.getItem('email');
+  let user=localStorage.getItem('user');
+  if(userEmail===email)
+  {
+    localStorage.setItem('user',user);
+  }
 
   fetch("/login", {
     method: "POST",

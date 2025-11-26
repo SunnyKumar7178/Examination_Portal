@@ -106,7 +106,7 @@
         <div class="container">
             <div class="row p-2">
                 <div class="">
-                    <input type="email" name="" id="" class="form-control" placeholder=" Enter email address">
+                    <input type="email" name="" id="email" class="form-control" placeholder=" Enter email address">
                     <span class="error" id="emailerror"></span>
 
                 </div>
@@ -244,9 +244,11 @@
                     if (msg === "Registration successful") {
                         let fn = document.getElementById("firstName").value;
                         let ln = document.getElementById("lastName").value;
+                        let em = document.getElementById("email").value;
                         let fullName = fn + " " + ln;
 
                         localStorage.setItem("user", fullName);
+                        localStorage.setItem("email",em);
                         window.location.href = "login.html";
                     }
 
